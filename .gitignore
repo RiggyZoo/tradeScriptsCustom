@@ -1,0 +1,53 @@
+# API Keys and Secrets
+.env
+*.key
+secrets.json
+
+# OpenAI cache
+.openai_cache/
+
+# Data files
+cot_data.zip
+*.csv
+cot_analysis.json
+gpt_signals.json
+gpt_news_analysis.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# MT5 compiled files
+*.ex5
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
+*.tmp
